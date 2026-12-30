@@ -1,2 +1,2 @@
-Over 50 epochs of latent flow matching on Flickr8k, validation MSE for velocity prediction fell from 1.636 to 0.924.  
-The generated images showed colors and textures, but the subjects described in the captions were hard to recognize.
+Trained a text-to-image transformer on Flickr8k using latent flow matching. Validation velocity MSE fell from 1.636 to 0.926 over 50 epochs.  
+Across 128 generated images, mean CLIP cosine similarity was 0.2030 for matching captions and 0.1873 for other captions.
